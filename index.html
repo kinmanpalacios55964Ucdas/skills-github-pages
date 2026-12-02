@@ -3,147 +3,131 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Welcome to my life</title>
+  <title>Kinman Palacios | Desarrollador de Software</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <nav>
-      <ul>
-        <li><a href="#hero">Inicio</a></li>
-        <li><a href="#hero">Sobre Mí</a></li>
+
+  <header class="header">
+    <nav class="navbar">
+      <a href="#inicio" class="logo">&lt;KinmanDev /&gt;</a>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre Mí</a></li>
         <li><a href="#projects">Proyectos</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
-      <button id="theme-toggle">Modo Oscuro</button>
+      <button id="theme-toggle" class="btn-theme" aria-label="Cambiar tema">🌙 Modo Oscuro</button>
     </nav>
   </header>
 
-  <section id="hero">
-    <h1>Hola, soy [Kinman Palacios Andrade]</h1>
-    <p>Desarrollador de Software</p>
-  </section>
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-content" id="inicio">
+        <span class="badge">Disponible para proyectos</span>
+        <h1>Hola, soy <span class="highlight">Kinman Palacios</span></h1>
+        <h2>Desarrollador de Software & Estudiante de Ingeniería</h2>
+        <p>
+          Apasionado por el desarrollo web moderno, la arquitectura limpia y la creación de soluciones 
+          digitales eficientes desde Manizales, Colombia.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn-primary">Explorar Proyectos</a>
+          <a href="https://github.com/kinmanpalacios55964Ucdas" target="_blank" class="btn-secondary">Mi GitHub</a>
+        </div>
+      </div>
+    </section>
 
-  <section id="projects">
-    <h2>Proyectos</h2>
-    <div class="filter-buttons">
-      <button class="filter-btn" data-category="all">Todos</button>
-      <button class="filter-btn" data-category="frontend">Frontend</button>
-      <button class="filter-btn" data-category="backend">Backend</button>
-      <button class="filter-btn" data-category="fullstack">Fullstack</button>
-    </div>
+    <section id="sobre-mi" class="about container">
+      <h2>Sobre Mí</h2>
+      <p>
+        Soy desarrollador en formación con enfoque en tecnologías web fundamentales (HTML5, CSS3, JavaScript) 
+        y desarrollo de lógica de servidor. Me enfoco en escribir código semántico, mantener buenas prácticas 
+        de control de versiones con Git y diseñar interfaces intuitivas que funcionen en cualquier dispositivo.
+      </p>
+      <div class="skills-list">
+        <span>HTML5 Semántico</span>
+        <span>CSS3 / Grid / Flexbox</span>
+        <span>JavaScript (ES6+)</span>
+        <span>Git & GitHub</span>
+        <span>SQL / Bases de Datos</span>
+      </div>
+    </section>
 
-    <div class="projects-grid">
-      <article class="project-card" data-category="frontend">
-        <h3>Proyecto 1</h3>
-        <p>Descripción corta del proyecto.</p>
-        <span>HTML, CSS, JS</span>
-        <a href="#" target="_blank">Ver Código</a>
-      </article>
+    <section id="projects" class="projects container">
+      <h2>Proyectos Destacados</h2>
+      <p class="section-subtitle">Filtra mi trabajo según el área de desarrollo:</p>
+      
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">Todos (3)</button>
+        <button class="filter-btn" data-filter="frontend">Frontend</button>
+        <button class="filter-btn" data-filter="backend">Backend</button>
+        <button class="filter-btn" data-filter="fullstack">Fullstack</button>
+      </div>
 
-      <article class="project-card" data-category="backend">
-        <h3>Proyecto 2</h3>
-        <p>Descripción corta del proyecto.</p>
-        <span>Node.js, Express</span>
-        <a href="#" target="_blank">Ver Código</a>
-      </article>
+      <div class="projects-grid">
+        <article class="project-card" data-category="frontend">
+          <div class="card-content">
+            <span class="tag">Frontend</span>
+            <h3>Portafolio Web Interactivo</h3>
+            <p>
+              Sitio web personal responsivo construido desde cero con arquitectura semántica, 
+              sistema de temas (modo claro/oscuro) y filtrado dinámico en el DOM.
+            </p>
+            <p class="tech"><strong>Stack:</strong> HTML5, CSS Grid, Flexbox, JavaScript</p>
+          </div>
+          <a href="https://github.com/kinmanpalacios55964Ucdas/skills-github-pages" target="_blank" class="btn-link">
+            Ver Repositorio en GitHub →
+          </a>
+        </article>
 
-      <article class="project-card" data-category="fullstack">
-        <h3>Proyecto 3</h3>
-        <p>Descripción corta del proyecto.</p>
-        <span>React, Node.js</span>
-        <a href="#" target="_blank">Ver Código</a>
-      </article>
-    </div>
-  </section>
+        <article class="project-card" data-category="backend">
+          <div class="card-content">
+            <span class="tag">Backend</span>
+            <h3>API de Control de Inventario</h3>
+            <p>
+              Servicio RESTful para gestión de productos, control de stock y registro de movimientos 
+              con validación de datos y consultas optimizadas.
+            </p>
+            <p class="tech"><strong>Stack:</strong> Node.js, Express, PostgreSQL</p>
+          </div>
+          <a href="https://github.com/kinmanpalacios55964Ucdas" target="_blank" class="btn-link">
+            Ver Código Fuente →
+          </a>
+        </article>
+
+        <article class="project-card" data-category="fullstack">
+          <div class="card-content">
+            <span class="tag">Fullstack</span>
+            <h3>Gestor de Tareas Universitarias</h3>
+            <p>
+              Aplicación web para organizar entregas académicas, fechas límite y prioridades 
+              con almacenamiento persistente e interfaz adaptable a móviles.
+            </p>
+            <p class="tech"><strong>Stack:</strong> HTML/CSS, JavaScript, Python, SQLite</p>
+          </div>
+          <a href="https://github.com/kinmanpalacios55964Ucdas" target="_blank" class="btn-link">
+            Ver Código Fuente →
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="contact container">
+      <h2>Contacto</h2>
+      <p>¿Quieres colaborar en un proyecto o revisar mi código?</p>
+      <div class="contact-links">
+        <a href="https://github.com/kinmanpalacios55964Ucdas" target="_blank" class="btn-primary">
+          Visitar Perfil de GitHub
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Kinman Palacios. Todos los derechos reservados.</p>
+  </footer>
 
   <script src="js/main.js"></script>
 </body>
 </html>
-
-:root {
-  --bg-color: #ffffff;
-  --text-color: #333333;
-}
-
-body.dark-mode {
-  --bg-color: #121212;
-  --text-color: #f4f4f4;
-}
-
-body {
-  background-color: var(--bg-color);
-  color: var(--text-color);
-  font-family: Arial, sans-serif;
-  margin: 0;
-}
-
-/* Flexbox para la navegación y Hero */
-header nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 1rem 2rem;
-}
-
-header nav ul {
-  display: flex;
-  list-style: none;
-  gap: 1.5rem;
-}
-
-#hero {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  min-height: 40vh;
-}
-
-/* CSS Grid para las tarjetas de proyectos */
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
-  padding: 2rem;
-}
-
-.project-card {
-  border: 1px solid #ccc;
-  padding: 1rem;
-  border-radius: 8px;
-}
-
-/* Media Query para dispositivos móviles */
-@media (max-width: 768px) {
-  header nav, header nav ul {
-    flex-direction: column;
-    gap: 0.5rem;
-  }
-  .projects-grid {
-    grid-template-columns: 1fr;
-  }
-}
-// Modo Oscuro
-const toggleBtn = document.getElementById('theme-toggle');
-toggleBtn.addEventListener('click', () => {
-  document.body.classList.toggle('dark-mode');
-});
-
-// Filtrado de proyectos
-const filterBtns = document.querySelectorAll('.filter-btn');
-const projectCards = document.querySelectorAll('.project-card');
-
-filterBtns.forEach(btn => {
-  btn.addEventListener('click', () => {
-    const category = btn.getAttribute('data-category');
-    
-    projectCards.forEach(card => {
-      if (category === 'all' || card.getAttribute('data-category') === category) {
-        card.style.display = 'block';
-      } else {
-        card.style.display = 'none';
-      }
-    });
-  });
-});
