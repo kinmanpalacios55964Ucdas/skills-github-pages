@@ -2,7 +2,7 @@
 # Portafolio Web Semántico — Curso Learn HTML (web.dev)
 
 **Autor:** Kinman Palacios  
-**Despliegue en vivo:** [Ver Portafolio en GitHub Pages](https://github.io)
+**Despliegue en vivo:** [https://kinmanpalacios55964ucdas.github.io/skills-github-pages/](https://kinmanpalacios55964ucdas.github.io/skills-github-pages/)
 
 ## Decisiones Arquitectónicas y Semánticas
 
@@ -13,5 +13,6 @@
 ## Certificación del Curso (100%)
 
 ![Badge Learn HTML Completado](badge-html.png)
+
 
 
