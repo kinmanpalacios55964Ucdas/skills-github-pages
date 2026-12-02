@@ -1,37 +1,17 @@
 
-<div align="center">
+# Portafolio Web Semántico — Curso Learn HTML (web.dev)
 
-# 🎉 Congratulations kinmanpalacios55964Ucdas! 🎉
+**Autor:** Kinman Palacios  
+**Despliegue en vivo:** [Ver Portafolio en GitHub Pages](https://github.io)
 
-<img src="https://octodex.github.com/images/welcometocat.png" height="200px" />
+## Decisiones Arquitectónicas y Semánticas
 
-### 🌟 You've successfully completed the exercise! 🌟
+1. **Estructura y Árbol de Accesibilidad (AOM):** Se reemplazaron contenedores genéricos (`<div>`) por etiquetas semánticas (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`), facilitando la navegación mediante tecnologías de asistencia y mejorando el SEO.
+2. **Datos Tabulares y Validación Nativa:** Se implementó una tabla semántica (`<table>`, `<caption>`, `<th scope="col">`) y un formulario con validación nativa en el navegador (`required`, `type="email"`, `pattern`) antes de procesar cualquier envío.
+3. **Componentes Nativos y Encapsulación:** Se utilizó `<details>` y `<summary>` para el acordeón de preguntas frecuentes, `<dialog>` con su API nativa (`showModal()`) para la ventana modal y `<template>` junto con **Shadow DOM** para encapsular estilos sin colisiones globales.
 
-## 🚀 Share Your Success!
+## Certificación del Curso (100%)
 
-**Show off your new skills and inspire others!**
+![Badge Learn HTML Completado](badge-html.png)
 
-<a href="https://twitter.com/intent/tweet?text=I%20just%20completed%20the%20%22GitHub%20Pages%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2Fkinmanpalacios55964Ucdas%2Fskills-github-pages%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn%0A" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Share%20on%20X-1da1f2?style=for-the-badge&logo=x&logoColor=white" alt="Share on X" />
-</a>
-<a href="https://bsky.app/intent/compose?text=I%20just%20completed%20the%20%22GitHub%20Pages%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2Fkinmanpalacios55964Ucdas%2Fskills-github-pages%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn%0A" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Share%20on%20Bluesky-0085ff?style=for-the-badge&logo=bluesky&logoColor=white" alt="Share on Bluesky" />
-</a>
-<a href="https://www.linkedin.com/feed/?shareActive=true&text=I%20just%20completed%20the%20%22GitHub%20Pages%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2Fkinmanpalacios55964Ucdas%2Fskills-github-pages%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn%0A" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Share%20on%20LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Share on LinkedIn" />
-</a>
-
-### 🎯 What's Next?
-**Keep the momentum going!**
-
-[![](https://img.shields.io/badge/Return%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/kinmanpalacios55964Ucdas/skills-github-pages/issues/1)
-[![GitHub Skills](https://img.shields.io/badge/Explore%20GitHub%20Skills-000000?style=for-the-badge&logo=github&logoColor=white)](https://skills.github.com)
-
-*There's no better way to learn than building things!* 🚀
-
-</div>
-
----
-
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
 

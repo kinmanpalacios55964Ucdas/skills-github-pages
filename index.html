@@ -3,63 +3,91 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kinman Palacios | Desarrollador de Software</title>
+  <meta name="description" content="Portafolio web de Kinman Palacios: arquitectura semántica HTML5, accesibilidad y desarrollo Full Stack.">
+  <meta name="author" content="Kinman Palacios">
+  <title>Kinman Palacios | Portafolio HTML5 Semántico</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
   <header class="header">
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Navegación principal">
       <a href="#inicio" class="logo">&lt;KinmanDev /&gt;</a>
       <ul class="nav-links">
         <li><a href="#inicio">Inicio</a></li>
         <li><a href="#sobre-mi">Sobre Mí</a></li>
         <li><a href="#projects">Proyectos</a></li>
+        <li><a href="#faq">FAQ</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
-      <button id="theme-toggle" class="btn-theme" aria-label="Cambiar tema">🌙 Modo Oscuro</button>
+      <button id="theme-toggle" class="btn-theme" aria-label="Alternar modo oscuro">🌙 Modo Oscuro</button>
     </nav>
   </header>
 
   <main>
+    <!-- Paso 1 y 2: Hero Semántico -->
     <section id="hero" class="hero">
       <div class="hero-content" id="inicio">
-        <span class="badge">Disponible para proyectos</span>
+        <span class="badge">Estándares Web &amp; Accesibilidad</span>
         <h1>Hola, soy <span class="highlight">Kinman Palacios</span></h1>
-        <h2>Desarrollador de Software & Estudiante de Ingeniería</h2>
+        <h2>Desarrollador Web &amp; Estudiante de Ingeniería</h2>
         <p>
-          Apasionado por el desarrollo web moderno, la arquitectura limpia y la creación de soluciones 
-          digitales eficientes desde Manizales, Colombia.
+          Construyendo aplicaciones web accesibles, semánticas y modernas desde Manizales, Colombia.
         </p>
         <div class="hero-buttons">
-          <a href="#projects" class="btn-primary">Explorar Proyectos</a>
-          <a href="https://github.com/kinmanpalacios55964Ucdas" target="_blank" class="btn-secondary">Mi GitHub</a>
+          <a href="#projects" class="btn-primary">Ver Proyectos</a>
+          <button id="open-modal-btn" class="btn-secondary">Ver Certificación (Modal)</button>
         </div>
       </div>
     </section>
 
+    <!-- Paso 2 y 3: Tabla de Habilidades + Web Component con Shadow DOM -->
     <section id="sobre-mi" class="about container">
-      <h2>Sobre Mí</h2>
+      <h2>Sobre Mí &amp; Matriz Técnica</h2>
       <p>
-        Soy desarrollador en formación con enfoque en tecnologías web fundamentales (HTML5, CSS3, JavaScript) 
-        y desarrollo de lógica de servidor. Me enfoco en escribir código semántico, mantener buenas prácticas 
-        de control de versiones con Git y diseñar interfaces intuitivas que funcionen en cualquier dispositivo.
+        Enfoque en arquitectura limpia, separación de responsabilidades (HTML/CSS/JS) y optimización del árbol de accesibilidad (AOM).
       </p>
-      <div class="skills-list">
-        <span>HTML5 Semántico</span>
-        <span>CSS3 / Grid / Flexbox</span>
-        <span>JavaScript (ES6+)</span>
-        <span>Git & GitHub</span>
-        <span>SQL / Bases de Datos</span>
+
+      <!-- Web Component encapsulado con Shadow DOM (Paso 4) -->
+      <skill-badge-card titulo="Arquitectura HTML5 &amp; Shadow DOM" nivel="100% Completado"></skill-badge-card>
+
+      <!-- Tabla semántica de habilidades (Paso 3) -->
+      <div class="table-wrapper">
+        <table>
+          <caption>Stack Tecnológico y Estándares Aplicados</caption>
+          <thead>
+            <tr>
+              <th scope="col">Capa</th>
+              <th scope="col">Tecnologías</th>
+              <th scope="col">Estándar / Enfoque</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Estructura</td>
+              <td>HTML5 Semántico, ARIA</td>
+              <td>Accesibilidad (AOM) y SEO</td>
+            </tr>
+            <tr>
+              <td>Presentación</td>
+              <td>CSS3, Grid, Flexbox</td>
+              <td>Diseño Responsivo y Variables</td>
+            </tr>
+            <tr>
+              <td>Comportamiento</td>
+              <td>JavaScript ES6+, Shadow DOM</td>
+              <td>APIs Nativas sin librerías</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
+    <!-- Paso 2 y 3: Proyectos con imágenes optimizadas y alt descriptivo -->
     <section id="projects" class="projects container">
       <h2>Proyectos Destacados</h2>
-      <p class="section-subtitle">Filtra mi trabajo según el área de desarrollo:</p>
-      
-      <div class="filter-buttons">
-        <button class="filter-btn active" data-filter="all">Todos (3)</button>
+      <div class="filter-buttons" role="group" aria-label="Filtrar proyectos">
+        <button class="filter-btn active" data-filter="all">Todos</button>
         <button class="filter-btn" data-filter="frontend">Frontend</button>
         <button class="filter-btn" data-filter="backend">Backend</button>
         <button class="filter-btn" data-filter="fullstack">Fullstack</button>
@@ -68,64 +96,116 @@
       <div class="projects-grid">
         <article class="project-card" data-category="frontend">
           <div class="card-content">
+            <img src="https://placehold.co" alt="Vista previa del Portafolio Semántico con HTML5 y CSS Grid" width="600" height="300" loading="lazy">
             <span class="tag">Frontend</span>
-            <h3>Portafolio Web Interactivo</h3>
-            <p>
-              Sitio web personal responsivo construido desde cero con arquitectura semántica, 
-              sistema de temas (modo claro/oscuro) y filtrado dinámico en el DOM.
-            </p>
-            <p class="tech"><strong>Stack:</strong> HTML5, CSS Grid, Flexbox, JavaScript</p>
+            <h3>Portafolio Web Semántico</h3>
+            <p>Arquitectura basada en los 22 módulos de web.dev con Dialog nativo, Shadow DOM y validación HTML5.</p>
+            <p class="tech"><strong>Stack:</strong> HTML5, CSS3, JavaScript</p>
           </div>
-          <a href="https://github.com/kinmanpalacios55964Ucdas/skills-github-pages" target="_blank" class="btn-link">
-            Ver Repositorio en GitHub →
-          </a>
+          <a href="https://github.com" target="_blank" rel="noopener" class="btn-link">Ver Repositorio →</a>
         </article>
 
         <article class="project-card" data-category="backend">
           <div class="card-content">
+            <img src="https://placehold.co" alt="Diagrama de arquitectura de la API REST de inventario" width="600" height="300" loading="lazy">
             <span class="tag">Backend</span>
             <h3>API de Control de Inventario</h3>
-            <p>
-              Servicio RESTful para gestión de productos, control de stock y registro de movimientos 
-              con validación de datos y consultas optimizadas.
-            </p>
+            <p>Servicio RESTful para gestión de productos con validación de peticiones HTTP y base de datos relacional.</p>
             <p class="tech"><strong>Stack:</strong> Node.js, Express, PostgreSQL</p>
           </div>
-          <a href="https://github.com/kinmanpalacios55964Ucdas" target="_blank" class="btn-link">
-            Ver Código Fuente →
-          </a>
+          <a href="https://github.com" target="_blank" rel="noopener" class="btn-link">Ver Código Fuente →</a>
         </article>
 
         <article class="project-card" data-category="fullstack">
           <div class="card-content">
+            <img src="https://placehold.co" alt="Interfaz del sistema de gestión de entregas universitarias" width="600" height="300" loading="lazy">
             <span class="tag">Fullstack</span>
             <h3>Gestor de Tareas Universitarias</h3>
-            <p>
-              Aplicación web para organizar entregas académicas, fechas límite y prioridades 
-              con almacenamiento persistente e interfaz adaptable a móviles.
-            </p>
-            <p class="tech"><strong>Stack:</strong> HTML/CSS, JavaScript, Python, SQLite</p>
+            <p>Plataforma web responsiva para organizar entregas académicas con almacenamiento persistente.</p>
+            <p class="tech"><strong>Stack:</strong> HTML/CSS, JS, Python, SQLite</p>
           </div>
-          <a href="https://github.com/kinmanpalacios55964Ucdas" target="_blank" class="btn-link">
-            Ver Código Fuente →
-          </a>
+          <a href="https://github.com" target="_blank" rel="noopener" class="btn-link">Ver Código Fuente →</a>
         </article>
       </div>
     </section>
 
-    <section id="contacto" class="contact container">
-      <h2>Contacto</h2>
-      <p>¿Quieres colaborar en un proyecto o revisar mi código?</p>
-      <div class="contact-links">
-        <a href="https://github.com/kinmanpalacios55964Ucdas" target="_blank" class="btn-primary">
-          Visitar Perfil de GitHub
-        </a>
+    <!-- Paso 4: Preguntas Frecuentes con <details> y <summary> nativos -->
+    <section id="faq" class="faq container">
+      <h2>Preguntas Frecuentes (FAQ)</h2>
+      <div class="faq-list">
+        <details>
+          <summary>¿Por qué usar etiquetas semánticas en lugar de &lt;div&gt;?</summary>
+          <p>Las etiquetas como &lt;header&gt;, &lt;nav&gt; y &lt;article&gt; construyen un Árbol de Accesibilidad (AOM) claro para lectores de pantalla y mejoran el SEO sin código extra.</p>
+        </details>
+        <details>
+          <summary>¿Qué ventaja ofrece el Shadow DOM en este proyecto?</summary>
+          <p>Permite encapsular el HTML y los estilos internos de un componente reutilizable evitando colisiones con el CSS global de la página.</p>
+        </details>
+        <details>
+          <summary>¿Cómo funciona la validación nativa en el formulario?</summary>
+          <p>Se delegan las reglas iniciales al navegador mediante atributos como required, type="email" y pattern antes de enviar datos al servidor.</p>
+        </details>
       </div>
+    </section>
+
+    <!-- Paso 3: Formulario de Contacto con Validación Nativa HTML5 -->
+    <section id="contacto" class="contact container">
+      <h2>Contacto Directo</h2>
+      <p>Envíame un mensaje (validación nativa HTML5 activa):</p>
+      <form id="contact-form" class="contact-form" method="POST" action="#contacto">
+        <div class="form-group">
+          <label for="nombre">Nombre completo *</label>
+          <input type="text" id="nombre" name="nombre" required minlength="3" placeholder="Ej. Laura Gómez">
+        </div>
+        <div class="form-group">
+          <label for="correo">Correo electrónico *</label>
+          <input type="email" id="correo" name="correo" required placeholder="usuario@dominio.com">
+        </div>
+        <div class="form-group">
+          <label for="telefono">Teléfono (10 dígitos) *</label>
+          <input type="tel" id="telefono" name="telefono" required pattern="[0-9]{10}" title="Ingresa exactamente 10 números" placeholder="3001234567">
+        </div>
+        <div class="form-group">
+          <label for="mensaje">Mensaje *</label>
+          <textarea id="mensaje" name="mensaje" rows="4" required minlength="10" placeholder="Escribe tu consulta aquí..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Enviar Mensaje</button>
+        <p id="form-feedback" aria-live="polite" class="feedback-msg"></p>
+      </form>
     </section>
   </main>
 
+  <!-- Paso 4: Ventana Modal nativa con <dialog> -->
+  <dialog id="cert-dialog" class="native-dialog">
+    <h3>Validación de Ingeniería HTML5</h3>
+    <p>Este portafolio implementa etiquetas semánticas, validación nativa de formularios, <code>&lt;details&gt;</code>, <code>&lt;dialog&gt;</code> y encapsulación mediante <strong>Shadow DOM</strong>.</p>
+    <button id="close-modal-btn" class="btn-primary">Cerrar Ventana</button>
+  </dialog>
+
+  <!-- Paso 4: Plantilla HTML reutilizable (<template>) para Shadow DOM -->
+  <template id="skill-card-template">
+    <style>
+      .shadow-box {
+        border: 2px solid #2563eb;
+        border-radius: 10px;
+        padding: 1rem 1.5rem;
+        margin: 1.5rem auto;
+        max-width: 480px;
+        background: rgba(37, 99, 235, 0.08);
+        text-align: center;
+        font-family: system-ui, sans-serif;
+      }
+      .shadow-title { font-weight: 700; color: #2563eb; margin: 0 0 0.25rem 0; }
+      .shadow-status { font-size: 0.9rem; margin: 0; opacity: 0.85; }
+    </style>
+    <div class="shadow-box">
+      <p class="shadow-title"></p>
+      <p class="shadow-status"></p>
+    </div>
+  </template>
+
   <footer class="footer">
-    <p>&copy; 2026 Kinman Palacios. Todos los derechos reservados.</p>
+    <p>&copy; 2026 Kinman Palacios. Desarrollado siguiendo los estándares de web.dev.</p>
   </footer>
 
   <script src="js/main.js"></script>
